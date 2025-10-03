@@ -1,0 +1,57 @@
+body{font-family: 'Times New Roman',
+Times,
+serif;
+background-image:url(bck/bck3.png);
+background-repeat: no-repeat;
+background-size:cover;
+background-position: center;
+background-attachment: fixed;
+margin: 0 auto;
+display: flex;
+flex-direction: column;
+min-height: 100vh;
+
+}
+.img1{
+  width: inherit;
+}
+.img1-div{
+  width: inherit;
+}
+.grid{
+padding-bottom: 100px;  
+display: flex;
+flex-direction: column;
+grid-template-columns: 1fr 1fr;
+}
+ .title{
+   margin-top:0px;
+   font-family: 'Times New Roman', Times, serif ;
+   font-weight: 500px;
+   font-size: 14px;
+   line-height: 20px;
+ }
+ .img1{
+  width: inherit;
+  height: 200px;
+ }
+ 
+.img-div{
+  width: 300px;
+}
+.title-div{
+  margin-left: 10px;
+}
+i{
+text-align: center;
+}
+.intro{
+  margin-top: 0;
+  text-align: center;
+  font-weight: bolder;
+letter-spacing: 0.4px;
+}
+.div2{
+  padding-left: 20px;
+  flex: 1;
+}

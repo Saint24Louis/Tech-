@@ -1,0 +1,114 @@
+body{
+  font-family: 'Times New Roman', Times, serif;
+  display: flex;
+  flex-direction: column;
+  background-image:url(bck/bck.png);
+background-repeat: no-repeat;
+background-size:cover;
+background-position: center;
+background-attachment: fixed;
+margin: 0 auto;
+min-height: 100vh;
+}
+.men{
+  background-color: mediumturquoise;
+
+  opacity: 0.6px;
+  color: #000;
+  border: none;
+  font-size: 12px;
+  border-radius: 3px;
+  text-decoration: none;
+}
+a{
+  text-decoration: none;
+}
+.name-div{
+  display: flex;
+  margin: 0auto;
+  align-items: center;
+  vertical-align: top;
+  justify-content: space-between;
+  margin-right: 12px;
+  margin-left: 12px;
+  margin-top: 0px;
+}
+
+h1{
+  padding-top: 10px;
+  text-align:center ;
+  font-family: 'Times New Roman', Times, serif;
+    margin-bottom: 8px;
+margin-top: 8%;
+}
+.desc{
+  vertical-align: top;
+  box-shadow: 10px;
+  opacity: 0.6;
+  padding-left: 10px;
+  padding-right: 10px;
+  background-color: skyblue;
+  padding-bottom: 73px;
+  align-self: center;
+  border-radius: 10px;
+  margin-top: 22%;
+  margin-left: 20px;
+  margin-right: 20px;
+box-shadow: 0 0 10px;
+}
+.title{
+
+  background-color: lightyan;
+  padding-bottom: 4px;
+  margin-left: 25px;
+  margin-right: 25px;
+  border-radius: 5px;
+}
+h3{
+  font-weight: normal;
+  font-size: 10px;
+  text-align: center;
+  margin-top: 0px;
+  text-align: center;
+  
+}
+.description{
+  margin-top: 85px;
+  text-align:center;
+  font-weight: bolder;
+  font-size: 17px;
+  font-style:italic;
+  line-height: 30px;
+}
+.desc{
+  display: flex;
+  align-items: center;
+}
+
+.feat{
+  margin-top:40px;
+  padding: 14px;
+  border-radius: 6px;
+  background: dodgerblue;
+  border: none;
+  width: 180px;
+  text-align: center;
+  display:block;
+  
+ }
+ .feat:active{
+   background-color: deepskyblue;
+   color: #fff;
+ }
+ .foot{
+   display: flex;
+justify-content: center;
+ }
+ footer{
+   text-align: center;
+   margin-top: 100px;
+   font-size: 11px;
+ }
+ .active-div{
+   flex: 1;
+ } 
